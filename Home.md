@@ -1,1 +1,1 @@
-Welcome to the website wiki!
+Welcome to the UNT Robotics website wiki! You can learn about our website structure, contributing, and so on here.
